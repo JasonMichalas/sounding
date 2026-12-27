@@ -2,7 +2,7 @@
 
 [Play Sounding in your browser](https://jasonmichalas.github.io/sounding/)
 
-Skate 372 metres across a glacial fjord while a pod of orcas swims beneath the ice. Jump three channels of open water and cross the checkered line beneath the red finish gate.
+Skate 372 metres across a glacial fjord while a pod of orcas swims beneath the ice. Jump three channels of open water and follow the orcas to the far side of the fjord.
 
 ## Choose a run
 
@@ -28,7 +28,7 @@ Skate 372 metres across a glacial fjord while a pod of orcas swims beneath the i
 
 On a touchscreen, use the arrows, Push and Jump. Landscape orientation gives you the widest view of the ice.
 
-**Watch both edges.** If you fall into the water, the skater breaks into pixels and your run starts over. Hitting a ridge rewinds you to safe ice while the clock keeps running.
+**Watch both edges.** If you fall into the water, a splash sends the skater flying apart into pixels. You start over from the first metre with a fresh clock. Hitting a ridge rewinds you to safe ice while the clock keeps running.
 
 ## Offline play
 
